@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  padding: 20px 50px;
+  background: #1e293b;
+}
+
+nav h1 {
+  color: #38bdf8;
+}
+
+section {
+  padding: 50px;
+}
+
+h2 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+ul {
+  margin-left: 20px;
+}
+
+li {
+  margin: 10px 0;
+}
+
+h3 {
+  margin-top: 20px;
+  color: #f8fafc;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h2 {
+  font-size: 3rem;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+button {
+  background: #38bdf8;
+  color: black;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills span {
+  background: #1e293b;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  width: 320px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
